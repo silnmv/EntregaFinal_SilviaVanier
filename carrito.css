@@ -1,0 +1,139 @@
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #c9c3c8;
+    color: #35033b;
+    font-family: "montserrat", sans-serif;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(66, 66, 66, 0.3);
+}
+
+thead {
+    background-color: #0d0d0d;
+    color: #ffffff;
+}
+
+th {
+    font-family: "merlina", sans-serif;
+    font-size: 26px;
+    font-weight: normal;
+    padding: 12px 8px;
+}
+
+td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #35033b;
+    vertical-align: middle;
+}
+
+td img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+tbody tr:hover {
+    background-color: #b5aeb4;
+}
+
+.eliminar {
+    background-color: #aa0f0f; 
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-family: "montserrat", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.eliminar:hover {
+    background-color: #7a0b0b;
+}
+
+.carrito-total {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #c9c3c8;
+    color: #35033b;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(66, 66, 66, 0.3);
+}
+
+.carrito-total p {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+#confirmar {
+    background-color: #35033b;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 30px;
+    font-family: "merlina", sans-serif;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#confirmar:hover {
+    background-color: #580861;
+}
+
+@media only screen and (max-width: 768px) {
+    table {
+        font-size: 15px;
+    }
+
+    th {
+        font-size: 20px;
+    }
+
+    td img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+   
+    table {
+        display: block;
+        overflow-x: auto;
+        font-size: 13px;
+    }
+
+    th {
+        font-size: 16px;
+        padding: 8px 4px;
+    }
+
+    td {
+        padding: 6px 4px;
+    }
+
+    .eliminar {
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+
+    .carrito-total p {
+        font-size: 20px;
+    }
+
+    #confirmar {
+        font-size: 22px;
+        padding: 10px 20px;
+    }
+}
